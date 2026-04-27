@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Read(//usr/local/bin/**)",
+      "Bash(export PATH=\"$PATH:/usr/local/bin:/opt/homebrew/bin\")",
+      "Bash(/opt/homebrew/bin/node --version)",
+      "Bash(~/.nvm/versions/node/v24.15.0/bin/node --version)",
+      "Bash(~/.nvm/versions/node/v24.15.0/bin/npm --version)",
+      "Bash(mv insulin-ai/AGENTS.md insulin-ai/CLAUDE.md insulin-ai/eslint.config.mjs insulin-ai/next-env.d.ts insulin-ai/next.config.ts insulin-ai/package-lock.json insulin-ai/package.json insulin-ai/postcss.config.mjs insulin-ai/README.md insulin-ai/tsconfig.json .)",
+      "Bash(mv insulin-ai/public .)",
+      "Bash(mv insulin-ai/src .)",
+      "Bash(mv insulin-ai/node_modules .)",
+      "Bash(rmdir insulin-ai *)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(npm --version)"
+    ]
+  }
+}
